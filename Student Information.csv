@@ -1,0 +1,11 @@
+Student_ID,Name,Age,Grade,Email,Major
+1001,Alice Johnson,20,A,alice.j@email.com,Computer Science
+1002,Bob Smith,21,B,b.smith@email.com,Mathematics
+1003,Charlie Davis,19,C,charlied@email.com,Physics
+1004,Diana Garcia,22,A,dgarcia@email.com,Biology
+1005,Evan Lee,20,B,elee8@email.com,History
+1006,Fiona White,21,A,fiona.w@email.com,Literature
+1007,George Brown,19,D,gbrown@email.com,Art
+1008,Hannah Davis,20,A,hdavis@email.com,Economics
+1009,Ian Martin,22,B,imartin@email.com,Engineering
+1010,Julia Wilson,21,C,jwilson@email.com,Chemistry
